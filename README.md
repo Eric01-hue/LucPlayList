@@ -7,6 +7,8 @@ de 200 MB. As barras ao redor do CD reagem ao som que está saindo do PC.
 
 Compatível com Windows 7, 8.1 e superiores.
 
+![LucPlayList](screenshot.png)
+
 Fiz porque procurei um programa assim, simples e leve de verdade, e não
 achei.
 
